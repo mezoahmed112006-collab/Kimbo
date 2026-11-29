@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kimbo</string>
+    <string name="grant">Allow drawing over apps</string>
+    <string name="start">Start / show Kimbo</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="stop">Stop</string>
+    <string name="status_no_permission">Kimbo needs permission to appear over other apps. Tap the first button, turn on \"Allow display over other apps\" for Kimbo, then come back.</string>
+    <string name="status_ready">Permission granted. Kimbo is ready.</string>
+    <string name="status_running">Kimbo is running.</string>
+    <string name="channel_name">Floating Kimbo</string>
+    <string name="notification_title">Kimbo is hanging out</string>
+    <string name="notification_text">Tap to open the app.</string>
+</resources>
